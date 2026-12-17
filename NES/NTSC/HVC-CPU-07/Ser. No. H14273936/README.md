@@ -34,6 +34,9 @@
           <li>
             <a href="#initial-testing">Initial testing</a>
           </li>
+          <li>
+            <a href="#replacing-the-rf-modulator">Replacing the RF modulator</a>
+          </li>
       </ul>
     <li>
       <a href="#casing">Casing</a>
@@ -143,6 +146,8 @@ The top cover is now disassembled and ready for cleaning. Note that the two plas
     <img src="Images/Dis_07.jpeg" alt="Description" width="700">
 </p>
 
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
+
 # Mainboard
 
 The mainboard consists of two PCBs. The large PCB, model HVC-CPU-07, is the logic board the CPU, PPU and glue logic. The smaller PCB is used supplying power to the other PCB and RF audio/video output to the TV set. The RF-modulator is marked with E210026 // 8D28A85B-J.
@@ -203,6 +208,21 @@ Performing some initial testing of the FAMICOM is not so straightforward due to 
     <img src="Images/Init_01.jpeg" alt="Description" width="700">
 </p>
 
+## Replacing the RF modulator
+
+The FAMICOM is build for the Japanese (and US) market which use the NTSC video standard. Although not impossible, it is very hard to source such a TV-set in Norway since this is where the European PAL standard is used. Also, RF-signals are of much poorer quality than compared to e.g. composite video.
+
+Luckily, there are solutions to cope with these issues. One of the best is the *PSU AV replacement board POWER VAMP V6* developed by Andrew Armstrong from
+[backofficeshow.com](https://backofficeshow.com/). Below are some pictures of the sourced POWER WAMP V6 before installation.
+
+<p align="center">
+    <img src="Images/Init_01.jpeg" alt="Description" width="700">
+</p>
+
+
+
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
+
 # Casing
 
 The covers are quite dirty, and they are cleaned properly with mild soapy water. After the cleaning the covers are are rinsed with some isopropanol to remove the most stubborn marks. Below is a picture of the covers after cleaning.
@@ -210,6 +230,8 @@ The covers are quite dirty, and they are cleaned properly with mild soapy water.
 <p align="center">
     <img src="Images/Case_01.jpeg" alt="Description" width="1000">
 </p>
+
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
 
