@@ -66,19 +66,19 @@ Below are some pictures of the Family Computer (FAMICOM) before refurbishment.
     <img src="Images/Start_01.jpeg" alt="Description" width="800">
 </p>
 
-<p align="center" float="left">
+<p align="center">
     <img src="Images/Start_02.jpeg" alt="Description" width="800">
 </p>
 
-<p align="center" float="left">
+<p align="center">
     <img src="Images/Start_03.jpeg" alt="Description" width="800">
 </p>
 
-<p align="center" float="left">
+<p align="center">
     <img src="Images/Start_04.jpeg" alt="Description" width="800">
 </p>
 
-<p align="center" float="left">
+<p align="center">
     <img src="Images/Start_05.jpeg" alt="Description" width="800">
 </p>
 
@@ -88,11 +88,11 @@ Below are some pictures of the Family Computer (FAMICOM) before refurbishment.
 
 Below are some pictures of the cardboard box and the user manuals accompanying the console. 
 
-<p align="center" float="left">
+<p align="center">
     <img src="Images/Start_07.jpeg" alt="Description" width="600">
 </p>
 
-<p align="center" float="left">
+<p align="center">
     <img src="Images/Start_08.jpeg" alt="Description" width="600">
 </p>
 
@@ -215,8 +215,9 @@ The FAMICOM is build for the Japanese (and US) market which use the NTSC video s
 Luckily, there are solutions to cope with these issues. One of the best is the *PSU AV replacement board POWER VAMP V6* developed by Andrew Armstrong from
 [backofficeshow.com](https://backofficeshow.com/). Below are some pictures of the sourced POWER WAMP V6 before installation.
 
-<p align="center">
-    <img src="Images/Init_01.jpeg" alt="Description" width="700">
+<p align="center" float="left">
+    <img src="Images/Main_05.jpeg" alt="Description" width="400">
+    <img src="Images/Main_06.jpeg" alt="Description" width="400">
 </p>
 
 
