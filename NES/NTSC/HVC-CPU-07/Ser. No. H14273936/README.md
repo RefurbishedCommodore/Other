@@ -267,6 +267,14 @@ To disassemble the 2nd controller, the six small screws[^2] are removed. **NOTE:
     <img src="Images/Main_10.jpeg" alt="Description" width="600">
 </p>
 
+The bottom cover is removed, and the interior is exposed. There are no immediate signs of any damage or corrosion. **NOTE:** The cable is winded several times around the screw posts. This is a quite genius way to implement a strain relief. Japanese engineering! Take note of these windings when re-assembling.
+
+<p align="center">
+    <img src="Images/Main_11.jpeg" alt="Description" width="600">
+</p>
+
+
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 # Casing
