@@ -220,8 +220,16 @@ Luckily, there are solutions to cope with these issues. One of the best is the *
     <img src="Images/Main_06.jpeg" alt="Description" width="400">
 </p>
 
+The installation is straightforward. The 7-wire flat cable is desoldered from the old RF-modulator and soldered to the VAMP V6 PCB. Also, the two wires from the power switch is soldered to the PCB. More detailed description on how to solder, and mount, the VAMP V6 can be found in at [backofficeshow.com](https://backofficeshow.com/).
+
 <p align="center">
     <img src="Images/Main_07.jpeg" alt="Description" width="800">
+</p>
+
+Now the new A/V replacement is mounted back into the top cover.
+
+<p align="center">
+    <img src="Images/Main_08.jpeg" alt="Description" width="800">
 </p>
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
