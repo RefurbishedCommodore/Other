@@ -279,6 +279,14 @@ Now the PCB is lifted from the top cover. With the PCB out of the way, one of th
     <img src="Images/Main_12.jpeg" alt="Description" width="600">
 </p>
 
+When the PCB is inspected I can see that there is quite some oxidization and dirt in the area where volume controller touches the traces. This can very possibly be the issue causing the humming noise.
+
+<p align="center">
+    <img src="Images/Main_13.jpeg" alt="Description" width="700">
+</p>
+
+
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 # Casing
