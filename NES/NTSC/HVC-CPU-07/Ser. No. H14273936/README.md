@@ -297,6 +297,18 @@ Both the volume controller glider, and the traces, are cleaned properly with iso
     <img src="Images/Main_17.jpeg" alt="Description" width="400">
 </p>
 
+The controller II is re-assembled, and the initial testing is restarted with the following results:
+
+<div align="center">
+    
+| Area | Test | Result | Note |
+|:----------:|:----------:|:----------:|:----------|
+| Video | Display game graphics | PASS | There is a still some noise in the video signal but way better than RF |
+| Audio | Play game music | PASS | Normal audio volume -  no humming noise |
+| Controls | Play game cartridge | PASS |  |
+
+</div>
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 # Casing
