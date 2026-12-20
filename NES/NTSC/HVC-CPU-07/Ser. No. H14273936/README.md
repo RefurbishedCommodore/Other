@@ -261,7 +261,7 @@ After some checking on the web I see that a common fault on the FAMICOM is that 
     <img src="Images/Main_09.jpeg" alt="Description" width="600">
 </p>
 
-To disassemble the 2nd controller, the six small screws are removed. **NOTE:** There is a small notch in the plastic which shows the correct alignment when later re-assembling the controller.
+To disassemble the 2nd controller, the six small screws[^2] are removed. **NOTE:** There is a small notch in the plastic which shows the correct alignment when later re-assembling the controller.
 
 <p align="center">
     <img src="Images/Main_10.jpeg" alt="Description" width="600">
@@ -294,4 +294,5 @@ A nice little feature with the VAMP V6 is that is comes with a small 3D printed 
 
 **Footnotes**
 [^1]: JIS pan head (5.2 mm), Sheet metal screw, Fully threaded, Thread diameter: 3.0 mm, Fastener length: 11.5 mm
+[^2]: JIS pan head (3.3 mm), Sheet metal screw, Fully threaded, Thread diameter: 2.0 mm, Fastener length: 7.5 mm
 
