@@ -242,6 +242,17 @@ The covers are quite dirty, and they are cleaned properly with mild soapy water.
     <img src="Images/Case_01.jpeg" alt="Description" width="1000">
 </p>
 
+A nice little feature with the VAMP V6 is that is comes with a small 3D printed bracket to cover the RF-holes. This little 3D printed part is mounted to the PCB when installed with the front cover. Below are some pictures of this small part, and how the rear of the FAMICOM looks after installation.
+
+<p align="center">
+    <img src="Images/Case_02.jpeg" alt="Description" width="400">
+</p>
+
+<p align="center">
+    <img src="Images/Case_03.jpeg" alt="Description" width="8000">
+</p>
+
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
