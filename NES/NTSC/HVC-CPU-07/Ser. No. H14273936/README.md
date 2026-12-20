@@ -257,7 +257,9 @@ First step in the troubleshooting is to measure the electrolytic capacitors whic
 
 After some checking on the web I see that a common fault on the FAMICOM is that the microphone and the volume control on the 2nd controller can cause this kind of humming noise.
 
-
+<p align="center">
+    <img src="Images/Main_09.jpeg" alt="Description" width="600">
+</p>
 
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
