@@ -37,6 +37,9 @@
           <li>
             <a href="#replacing-the-rf-modulator">Replacing the RF modulator</a>
           </li>
+          <li>
+            <a href="#troubleshooting-the-audio">Troubleshooting the audio</a>
+          </li>
       </ul>
     <li>
       <a href="#casing">Casing</a>
@@ -231,6 +234,31 @@ Now the new A/V replacement is mounted back into the top cover.
 <p align="center">
     <img src="Images/Main_08.jpeg" alt="Description" width="800">
 </p>
+
+The initial testing procedure is repeated. But this time a **Retroscaler 2x** device is used to convert the NTSC composite video to HDMI. **NOTE:** the reason for using a scaler is that I do not have a NTSC TV set capable of displaying composite video. A PAL TV set will display a NTSC composite video signal, but you will experience that the video is either black/white, rolling or showing odd-looking colours.
+
+Performing the initial testing again gives the following results: 
+
+<div align="center">
+    
+| Area | Test | Result | Note |
+|:----------:|:----------:|:----------:|:----------|
+| Video | Display game graphics | PASS | There is a still some noise in the video signal but way better than RF |
+| Audio | Play game music | PASS | There is audio, but it is very low and compete with a humming noise |
+| Controls | Play game cartridge | PASS |  |
+
+</div>
+
+## Troubleshooting the audio
+
+There is audio, but the audio is very hard to hear. You need to turn the volume on the TV set to maximum (mine goes to 11), and there is a very annoying humming noise in addition to the audio itself. So, there is obviously something wrong here.
+
+First step in the troubleshooting is to measure the electrolytic capacitors which are part of the audio circuitry. But all of these checks out fine with a multimeter, so I do not think this is the problem.
+
+After some checking on the web I see that a common fault on the FAMICOM is that the microphone and the volume control on the 2nd controller can cause this kind of humming noise.
+
+
+
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
