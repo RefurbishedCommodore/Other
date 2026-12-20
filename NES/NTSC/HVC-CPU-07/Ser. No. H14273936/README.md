@@ -285,7 +285,17 @@ When the PCB is inspected I can see that there is quite some oxidization and dir
     <img src="Images/Main_13.jpeg" alt="Description" width="700">
 </p>
 
+Both the volume controller glider, and the traces, are cleaned properly with isopropanol. The volume controller slider is also cleaned with a glass fiber pen.
 
+<p align="center" float="left">
+    <img src="Images/Main_14.jpeg" alt="Description" width="400">
+    <img src="Images/Main_15.jpeg" alt="Description" width="400">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Main_16.jpeg" alt="Description" width="400">
+    <img src="Images/Main_17.jpeg" alt="Description" width="400">
+</p>
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
