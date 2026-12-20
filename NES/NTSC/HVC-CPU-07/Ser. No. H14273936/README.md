@@ -261,6 +261,11 @@ After some checking on the web I see that a common fault on the FAMICOM is that 
     <img src="Images/Main_09.jpeg" alt="Description" width="600">
 </p>
 
+To disassemble the 2nd controller, the six small screws are removed. **NOTE:** There is a small notch in the plastic which shows the correct alignment when later re-assembling the controller.
+
+<p align="center">
+    <img src="Images/Main_10.jpeg" alt="Description" width="600">
+</p>
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
