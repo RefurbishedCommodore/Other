@@ -273,7 +273,11 @@ The bottom cover is removed, and the interior is exposed. There are no immediate
     <img src="Images/Main_11.jpeg" alt="Description" width="600">
 </p>
 
+Now the PCB is lifted from the top cover. With the PCB out of the way, one of the important components which could case the humming noise is exposed: the volume controller.
 
+<p align="center">
+    <img src="Images/Main_12.jpeg" alt="Description" width="600">
+</p>
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
