@@ -220,7 +220,9 @@ Luckily, there are solutions to cope with these issues. One of the best is the *
     <img src="Images/Main_06.jpeg" alt="Description" width="400">
 </p>
 
-
+<p align="center">
+    <img src="Images/Main_07.jpeg" alt="Description" width="800">
+</p>
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
