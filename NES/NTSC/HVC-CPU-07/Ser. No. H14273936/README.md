@@ -351,6 +351,25 @@ Below is a picture gallery from the testing (with Retroscaler 2x).
     <img src="Images/Test_08.png" alt="Description" width="200">
 </p>
 
+<p align="center" float="left">
+    <img src="Images/Test_09.png" alt="Description" width="200">
+    <img src="Images/Test_10.png" alt="Description" width="200">
+    <img src="Images/Test_11.png" alt="Description" width="200">
+    <img src="Images/Test_12.png" alt="Description" width="200">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Test_13.png" alt="Description" width="200">
+    <img src="Images/Test_14.png" alt="Description" width="200">
+    <img src="Images/Test_15.png" alt="Description" width="200">
+    <img src="Images/Test_16.png" alt="Description" width="200">
+</p>
+
+<p align="center" float="left">
+    <img src="Images/Test_17.png" alt="Description" width="200">
+    <img src="Images/Test_18.png" alt="Description" width="200">
+</p>
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
