@@ -344,6 +344,13 @@ Below is a picture gallery from the testing (with Retroscaler 2x).
     <img src="Images/Test_04.png" alt="Description" width="200">
 </p>
 
+<p align="center" float="left">
+    <img src="Images/Test_05.png" alt="Description" width="200">
+    <img src="Images/Test_06.png" alt="Description" width="200">
+    <img src="Images/Test_07.png" alt="Description" width="200">
+    <img src="Images/Test_08.png" alt="Description" width="200">
+</p>
+
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
 
