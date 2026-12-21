@@ -329,6 +329,20 @@ A nice little feature with the VAMP V6 is that is comes with a small 3D printed 
     <img src="Images/Case_03.jpeg" alt="Description" width="8000">
 </p>
 
+[![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
+
+# Testing
+
+Testing is done by running the games which followed the console. As far as I can see the FAMICOM works as it should - but the image quality is not as good as I hoped for. If this is caused by the Retroscaler 2x or something else (such as noise from the DC power supply) is not known. A new 9 V DC power supply and a different AV to HMDI converter is ordered and the test will be run again when these arrive.
+
+Below is a picture gallery from the testing (with Retroscaler 2x).
+
+<p align="center" float="left">
+    <img src="Images/Test_01.png" alt="Description" width="200">
+    <img src="Images/Test_02.png" alt="Description" width="200">
+    <img src="Images/Test_03.png" alt="Description" width="200">
+    <img src="Images/Test_04.png" alt="Description" width="200">
+</p>
 
 [![Back to TOC](https://img.shields.io/badge/TOC-grey?style=plastic)](#table-of-contents)
 
